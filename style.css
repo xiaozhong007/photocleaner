@@ -59,8 +59,10 @@ h1 span { color: var(--accent); }
 .motion-page .film h2 { margin: 0 0 .32rem; font-size: 1.15rem; line-height: 1.2; letter-spacing: -.025em; }
 h2 { font-size: clamp(2.1rem, 4.7vw, 3.65rem); line-height: 1; letter-spacing: -.065em; margin-top: .55rem; }
 .film-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.film-grid--portrait { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .film { overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); scroll-margin-top: 1rem; }
 .film video { width: 100%; aspect-ratio: 16 / 9; background: var(--base); }
+.film-grid--portrait video { aspect-ratio: 9 / 16; object-fit: contain; }
 .film-info { display: flex; justify-content: space-between; gap: .75rem; padding: 1rem 1.2rem 1.2rem; }
 .film h3 { margin-bottom: .32rem; letter-spacing: -.025em; }
 .film p { font-size: .94rem; }
@@ -78,7 +80,12 @@ h2 { font-size: clamp(2.1rem, 4.7vw, 3.65rem); line-height: 1; letter-spacing: -
   .device-front { left: 18%; }
   .section-heading { display: grid; }
   .film-grid { grid-template-columns: 1fr; }
+  .film-grid--portrait { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .privacy { align-items: flex-start; flex-direction: column; }
+}
+@media (max-width: 460px) {
+  .orbit-outer { width: 88%; }
+  .film-grid--portrait { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) {
   :root { scroll-behavior: auto; --motion: 0ms; }
