@@ -1,0 +1,81 @@
+ar/index.html
+  s_14c46db65d96ab::t_27245415e5ec6e 1-160
+cs/index.html
+  s_14c46db65d96ab::t_fff7a6f37b95c5 1-160
+da/index.html
+  s_14c46db65d96ab::t_606ce085e5f9b9 1-160
+de/index.html
+  s_14c46db65d96ab::t_1459875e3fd365 1-160
+download-links.js
+  s_14c46db65d96ab::t_2a6ccaf81dcdc5 12-17
+es-es/index.html
+  s_14c46db65d96ab::t_e00ff9280e186b 1-160
+es-mx/index.html
+  s_14c46db65d96ab::t_b686aa0b7355e0 1-160
+fi/index.html
+  s_14c46db65d96ab::t_b4d0d1d5c5f5f9 1-160
+fr/index.html
+  s_14c46db65d96ab::t_a321988fcc07fb 1-160
+guides/find-large-videos.html
+  s_14c46db65d96ab::t_f0f30afbdc94d8 1-43
+guides/swipe-to-delete-photos.html
+  s_14c46db65d96ab::t_79cd12e5bc3ce8 1-44
+he/index.html
+  s_14c46db65d96ab::t_2b0c578b4699ea 1-160
+hi/index.html
+  s_14c46db65d96ab::t_c86d9711c7fa6f 1-160
+home.css
+  s_14c46db65d96ab::t_3a159b9a4570e1 1-405
+hu/index.html
+  s_14c46db65d96ab::t_a0c3938d3e6592 1-160
+id/index.html
+  s_14c46db65d96ab::t_dacabc7d6d5ab3 1-160
+index.html
+  s_14c46db65d96ab::t_8f8d12088f6030 2,6-52,54,56-64,68-78,80-97,100-103,105-134,137-141,144-149,151-158
+it/index.html
+  s_14c46db65d96ab::t_14c971772093c4 1-160
+ja/index.html
+  s_14c46db65d96ab::t_3d5d83d7605234 1-160
+ko/index.html
+  s_14c46db65d96ab::t_fc66178005cdfb 1-160
+ms/index.html
+  s_14c46db65d96ab::t_1b058e7095f041 1-160
+nb/index.html
+  s_14c46db65d96ab::t_852bed0e5f4644 1-160
+nl/index.html
+  s_14c46db65d96ab::t_9d28490c4a08fe 1-160
+pl/index.html
+  s_14c46db65d96ab::t_e981096144a3b0 1-160
+pt-br/index.html
+  s_14c46db65d96ab::t_74e84680104277 1-160
+pt-pt/index.html
+  s_14c46db65d96ab::t_f06e0cf1d40a71 1-160
+ro/index.html
+  s_14c46db65d96ab::t_0d21f2701f566a 1-160
+ru/index.html
+  s_14c46db65d96ab::t_1f140f96ce1689 1-160
+site.css
+  s_14c46db65d96ab::t_d1a86884a864d8 1-370
+sitemap.xml
+  s_14c46db65d96ab::t_e80e2c268428b2 1-1164
+sk/index.html
+  s_14c46db65d96ab::t_f5a37dfce2c3d7 1-160
+sv/index.html
+  s_14c46db65d96ab::t_0f58f8c2bad1f0 1-160
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.54-trip",
+  "base_commit_sha": "089f807b7631d8167520ce5bae25d1cab7102890",
+  "prompts": {},
+  "sessions": {
+    "s_14c46db65d96ab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24678-c190-7211-afad-d78a53660b3b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "zhougaolei <zhougaolei@trip.com>"
+    }
+  }
+}
