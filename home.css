@@ -386,6 +386,19 @@ html[dir="rtl"] .home .swipe-controls button {
   font-size: .78em;
   font-weight: 550;
 }
+.guide-links a {
+  gap: .55em;
+}
+.guide-language {
+  flex: 0 0 auto;
+  padding: .13em .53em;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--mint);
+  color: var(--muted);
+  font-size: .78em;
+  font-weight: 600;
+}
 @media (max-width: 520px) {
   .locale-picker ul {
     grid-template-columns: repeat(2, minmax(0, 1fr));

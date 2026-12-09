@@ -1154,9 +1154,45 @@
   </url>
   <url>
     <loc>https://xiaozhong007.github.io/photocleaner/guides/swipe-to-delete-photos.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaozhong007.github.io/photocleaner/guides/swipe-to-delete-photos.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://xiaozhong007.github.io/photocleaner/guides/es/eliminar-fotos-deslizando.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://xiaozhong007.github.io/photocleaner/guides/de/fotos-durch-wischen-loeschen.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaozhong007.github.io/photocleaner/guides/swipe-to-delete-photos.html" />
+  </url>
+  <url>
+    <loc>https://xiaozhong007.github.io/photocleaner/guides/es/eliminar-fotos-deslizando.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaozhong007.github.io/photocleaner/guides/swipe-to-delete-photos.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://xiaozhong007.github.io/photocleaner/guides/es/eliminar-fotos-deslizando.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://xiaozhong007.github.io/photocleaner/guides/de/fotos-durch-wischen-loeschen.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaozhong007.github.io/photocleaner/guides/swipe-to-delete-photos.html" />
+  </url>
+  <url>
+    <loc>https://xiaozhong007.github.io/photocleaner/guides/de/fotos-durch-wischen-loeschen.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaozhong007.github.io/photocleaner/guides/swipe-to-delete-photos.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://xiaozhong007.github.io/photocleaner/guides/es/eliminar-fotos-deslizando.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://xiaozhong007.github.io/photocleaner/guides/de/fotos-durch-wischen-loeschen.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaozhong007.github.io/photocleaner/guides/swipe-to-delete-photos.html" />
   </url>
   <url>
     <loc>https://xiaozhong007.github.io/photocleaner/guides/find-large-videos.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaozhong007.github.io/photocleaner/guides/find-large-videos.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://xiaozhong007.github.io/photocleaner/guides/es/encontrar-videos-grandes.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://xiaozhong007.github.io/photocleaner/guides/de/grosse-videos-finden.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaozhong007.github.io/photocleaner/guides/find-large-videos.html" />
+  </url>
+  <url>
+    <loc>https://xiaozhong007.github.io/photocleaner/guides/es/encontrar-videos-grandes.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaozhong007.github.io/photocleaner/guides/find-large-videos.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://xiaozhong007.github.io/photocleaner/guides/es/encontrar-videos-grandes.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://xiaozhong007.github.io/photocleaner/guides/de/grosse-videos-finden.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaozhong007.github.io/photocleaner/guides/find-large-videos.html" />
+  </url>
+  <url>
+    <loc>https://xiaozhong007.github.io/photocleaner/guides/de/grosse-videos-finden.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xiaozhong007.github.io/photocleaner/guides/find-large-videos.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://xiaozhong007.github.io/photocleaner/guides/es/encontrar-videos-grandes.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://xiaozhong007.github.io/photocleaner/guides/de/grosse-videos-finden.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xiaozhong007.github.io/photocleaner/guides/find-large-videos.html" />
   </url>
   <url>
     <loc>https://xiaozhong007.github.io/photocleaner/support.html</loc>
