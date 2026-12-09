@@ -75,11 +75,13 @@
   margin: 0;
 }
 .swipe-visual {
+  --swipe-visual-height: clamp(355px, 33vw, 470px);
+  --swipe-phone-width: clamp(140px, 49%, 219px);
   position: relative;
   display: grid;
   place-items: center;
   isolation: isolate;
-  height: clamp(355px, 33vw, 470px);
+  height: var(--swipe-visual-height);
 }
 .swipe-visual::before, .swipe-visual::after {
   position: absolute;
@@ -120,12 +122,17 @@
   transform: rotate(13deg);
 }
 .preview-phone {
+  --screen-ratio: calc(436 / 948);
+  --frame-width: 5px;
   position: relative;
-  width: clamp(140px, 49%, 219px);
-  max-height: 100%;
-  aspect-ratio: 436 / 948;
+  box-sizing: content-box;
+  width: min(
+    calc(var(--swipe-phone-width) - 2 * var(--frame-width)),
+    calc((var(--swipe-visual-height) - 2 * var(--frame-width)) * var(--screen-ratio))
+  );
+  aspect-ratio: var(--screen-ratio);
   overflow: hidden;
-  border: 5px solid #202439;
+  border: var(--frame-width) solid #202439;
   outline: 1px solid #93aac9;
   border-radius: clamp(19px, 2.4vw, 33px);
   background: #251e24;
@@ -145,7 +152,7 @@
   inset: 0;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
 }
 .preview-phone img + img {
   opacity: 0;
@@ -309,8 +316,10 @@
   .home .display { font-size: clamp(3rem, 9.5vw, 5rem); }
   .swipe-stage { display: flex; flex-direction: column; }
   .swipe-caption { order: -1; margin: 0; }
-  .swipe-visual { height: clamp(270px, 75vw, 430px); }
-  .preview-phone { width: min(44%, 171px); max-height: 95%; }
+  .swipe-visual {
+    --swipe-visual-height: clamp(270px, 88vw, 430px);
+    --swipe-phone-width: min(44%, 171px);
+  }
   .feature-explorer { grid-template-columns: minmax(0,1fr); }
 }
 @media (prefers-reduced-motion: reduce) {
