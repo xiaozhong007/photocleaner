@@ -1,0 +1,89 @@
+ar/index.html
+  s_14c46db65d96ab::t_0dc80139ff55ad 139-141
+cs/index.html
+  s_14c46db65d96ab::t_9a4cd98e690151 139-141
+da/index.html
+  s_14c46db65d96ab::t_a4612cd4b4e19a 139-141
+de/index.html
+  s_14c46db65d96ab::t_4de1e873f98863 139-141
+es-es/index.html
+  s_14c46db65d96ab::t_0f85b75a53361d 139-141
+es-mx/index.html
+  s_14c46db65d96ab::t_d887984e1ecc6f 139-141
+fi/index.html
+  s_14c46db65d96ab::t_0f8941f73cfd0d 139-141
+fr/index.html
+  s_14c46db65d96ab::t_99cf60c59c91ec 139-141
+guides/de/fotos-durch-wischen-loeschen.html
+  s_14c46db65d96ab::t_380cbbe0722002 1-40
+guides/de/grosse-videos-finden.html
+  s_14c46db65d96ab::t_f4e0f3c8e5a5e2 1-40
+guides/es/eliminar-fotos-deslizando.html
+  s_14c46db65d96ab::t_2978759ab46f8f 1-40
+guides/es/encontrar-videos-grandes.html
+  s_14c46db65d96ab::t_db8f06aad0c620 1-40
+guides/find-large-videos.html
+  s_14c46db65d96ab::t_a91b3755badfde 9-12
+guides/swipe-to-delete-photos.html
+  s_14c46db65d96ab::t_67a191ea2ab0ec 9-12
+he/index.html
+  s_14c46db65d96ab::t_383c20c782ffb8 139-141
+hi/index.html
+  s_14c46db65d96ab::t_10cedcde94c152 139-141
+home.css
+  s_6bbc6fa97cf1dd::t_ba7370e029570a 389-401
+hu/index.html
+  s_14c46db65d96ab::t_498fad3eb0cfae 139-141
+id/index.html
+  s_14c46db65d96ab::t_cfc5fc3c9778c0 139-141
+index.html
+  s_14c46db65d96ab::t_9ee96f13453f29 139-141
+it/index.html
+  s_14c46db65d96ab::t_296b8bf5700f79 139-141
+ja/index.html
+  s_14c46db65d96ab::t_ec140d8d24d0e6 139-141
+ko/index.html
+  s_14c46db65d96ab::t_945e66ea6486fc 139-141
+ms/index.html
+  s_14c46db65d96ab::t_56f363a7def81a 139-141
+nb/index.html
+  s_14c46db65d96ab::t_b5fa79b1cd5f41 139-141
+nl/index.html
+  s_14c46db65d96ab::t_67de5f16ce01fe 139-141
+pl/index.html
+  s_14c46db65d96ab::t_5973553f7126b2 139-141
+pt-br/index.html
+  s_14c46db65d96ab::t_7859801717a496 139-141
+pt-pt/index.html
+  s_14c46db65d96ab::t_d6c38392235ac8 139-141
+ro/index.html
+  s_14c46db65d96ab::t_ac2430fd85dc5a 139-141
+ru/index.html
+  s_14c46db65d96ab::t_ab6383d95d19d0 139-141
+sitemap.xml
+  s_14c46db65d96ab::t_dc08c4222fca02 1157-1174,1178-1195
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.54-trip",
+  "base_commit_sha": "11ba449ae5980750916001d95dd93f9e49565433",
+  "prompts": {},
+  "sessions": {
+    "s_14c46db65d96ab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24678-c190-7211-afad-d78a53660b3b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "zhougaolei <zhougaolei@trip.com>"
+    },
+    "s_6bbc6fa97cf1dd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3ec8a9cc-00e9-41e4-88a6-bac186a48a0b",
+        "model": "deepseek-v4-1-flash-261017"
+      },
+      "human_author": "zhougaolei <zhougaolei@trip.com>"
+    }
+  }
+}
