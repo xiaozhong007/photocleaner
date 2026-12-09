@@ -9,4 +9,10 @@ if (appStoreURL) {
   document.querySelectorAll('[data-store-download]').forEach((link) => {
     link.href = appStoreURL;
   });
+
+  document.querySelectorAll('[data-keep-campaign]').forEach((link) => {
+    const destination = new URL(link.href);
+    destination.searchParams.set('from', source);
+    link.href = destination.href;
+  });
 }

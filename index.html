@@ -1,100 +1,160 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Find similar photos and review your biggest videos with Photowise. Photo analysis stays on your iPhone.">
-  <title>Photowise — Tidy up. Stay private.</title>
-  <link rel="icon" href="media/icon.png">
-  <link rel="stylesheet" href="style.css?v=portrait-demos">
-  <script src="players.js" defer></script>
+  <title>PhotoWise – Swipe to Clean Photos on iPhone</title>
+  <meta name="description" content="Swipe left to move unwanted photos to the Recycle Bin or right to keep them. Compare similar photos and find your largest iPhone videos.">
+  <meta name="theme-color" content="#11172a">
+  <meta name="apple-itunes-app" content="app-id=6760967181">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="PhotoWise – Swipe to Clean Photos on iPhone">
+  <meta property="og:description" content="Keep the good shots. Clear the rest. Swipe through clutter or find your largest videos.">
+  <meta property="og:url" content="https://xiaozhong007.github.io/photocleaner/">
+  <meta property="og:image" content="https://xiaozhong007.github.io/photocleaner/media/home.webp">
+  <link rel="canonical" href="https://xiaozhong007.github.io/photocleaner/">
+  <link rel="alternate" hreflang="en" href="https://xiaozhong007.github.io/photocleaner/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://xiaozhong007.github.io/photocleaner/zh-hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://xiaozhong007.github.io/photocleaner/zh-hant/">
+  <link rel="alternate" hreflang="es-ES" href="https://xiaozhong007.github.io/photocleaner/es-es/">
+  <link rel="alternate" hreflang="es-MX" href="https://xiaozhong007.github.io/photocleaner/es-mx/">
+  <link rel="alternate" hreflang="fr" href="https://xiaozhong007.github.io/photocleaner/fr/">
+  <link rel="alternate" hreflang="de" href="https://xiaozhong007.github.io/photocleaner/de/">
+  <link rel="alternate" hreflang="ja" href="https://xiaozhong007.github.io/photocleaner/ja/">
+  <link rel="alternate" hreflang="ko" href="https://xiaozhong007.github.io/photocleaner/ko/">
+  <link rel="alternate" hreflang="cs" href="https://xiaozhong007.github.io/photocleaner/cs/">
+  <link rel="alternate" hreflang="sk" href="https://xiaozhong007.github.io/photocleaner/sk/">
+  <link rel="alternate" hreflang="it" href="https://xiaozhong007.github.io/photocleaner/it/">
+  <link rel="alternate" hreflang="pt-BR" href="https://xiaozhong007.github.io/photocleaner/pt-br/">
+  <link rel="alternate" hreflang="pt-PT" href="https://xiaozhong007.github.io/photocleaner/pt-pt/">
+  <link rel="alternate" hreflang="nl" href="https://xiaozhong007.github.io/photocleaner/nl/">
+  <link rel="alternate" hreflang="sv" href="https://xiaozhong007.github.io/photocleaner/sv/">
+  <link rel="alternate" hreflang="da" href="https://xiaozhong007.github.io/photocleaner/da/">
+  <link rel="alternate" hreflang="nb" href="https://xiaozhong007.github.io/photocleaner/nb/">
+  <link rel="alternate" hreflang="fi" href="https://xiaozhong007.github.io/photocleaner/fi/">
+  <link rel="alternate" hreflang="pl" href="https://xiaozhong007.github.io/photocleaner/pl/">
+  <link rel="alternate" hreflang="ro" href="https://xiaozhong007.github.io/photocleaner/ro/">
+  <link rel="alternate" hreflang="hu" href="https://xiaozhong007.github.io/photocleaner/hu/">
+  <link rel="alternate" hreflang="tr" href="https://xiaozhong007.github.io/photocleaner/tr/">
+  <link rel="alternate" hreflang="uk" href="https://xiaozhong007.github.io/photocleaner/uk/">
+  <link rel="alternate" hreflang="ar" href="https://xiaozhong007.github.io/photocleaner/ar/">
+  <link rel="alternate" hreflang="he" href="https://xiaozhong007.github.io/photocleaner/he/">
+  <link rel="alternate" hreflang="hi" href="https://xiaozhong007.github.io/photocleaner/hi/">
+  <link rel="alternate" hreflang="id" href="https://xiaozhong007.github.io/photocleaner/id/">
+  <link rel="alternate" hreflang="ms" href="https://xiaozhong007.github.io/photocleaner/ms/">
+  <link rel="alternate" hreflang="vi" href="https://xiaozhong007.github.io/photocleaner/vi/">
+  <link rel="alternate" hreflang="th" href="https://xiaozhong007.github.io/photocleaner/th/">
+  <link rel="alternate" hreflang="ru" href="https://xiaozhong007.github.io/photocleaner/ru/">
+  <link rel="alternate" hreflang="x-default" href="https://xiaozhong007.github.io/photocleaner/">
+  <link rel="sitemap" href="https://xiaozhong007.github.io/photocleaner/sitemap.xml">
+  <link rel="icon" type="image/webp" href="media/icon.webp">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="home.css">
   <script src="download-links.js" defer></script>
+  <script src="swipe-demo.js" defer></script>
 </head>
-<body>
-  <header class="wrap topbar">
-    <a class="brand" href="#top"><img src="media/icon.png" width="36" height="36" alt="">Photowise</a>
-    <nav aria-label="Main">
-      <a href="#films">Demos</a>
-      <a class="store-link" data-store-download href="https://apps.apple.com/app/apple-store/id6760967181?pt=127903384&amp;ct=web-home&amp;mt=8">App Store <span aria-hidden="true">↗</span></a>
+<body class="home">
+  <a class="skip" href="#top">Skip to content</a>
+  <header class="header wrap">
+    <a class="brand" href="./"><img src="media/icon.webp" width="32" height="32" alt="">PhotoWise</a>
+    <nav class="nav" aria-label="Features">
+      <a href="#films">Features</a>
+      <a href="#guides">Guides</a>
+      <a href="support.html">Support</a>
+      <details class="locale-picker"><summary aria-label="Languages: English">English</summary><ul><li><a data-keep-campaign href="./" lang="en" hreflang="en" dir="ltr" aria-current="page">English</a></li><li><a data-keep-campaign href="zh-hans/" lang="zh-Hans" hreflang="zh-Hans" dir="ltr">简体中文</a></li><li><a data-keep-campaign href="zh-hant/" lang="zh-Hant" hreflang="zh-Hant" dir="ltr">繁體中文</a></li><li><a data-keep-campaign href="es-es/" lang="es-ES" hreflang="es-ES" dir="ltr">Español (España)</a></li><li><a data-keep-campaign href="es-mx/" lang="es-MX" hreflang="es-MX" dir="ltr">Español (México)</a></li><li><a data-keep-campaign href="fr/" lang="fr" hreflang="fr" dir="ltr">Français</a></li><li><a data-keep-campaign href="de/" lang="de" hreflang="de" dir="ltr">Deutsch</a></li><li><a data-keep-campaign href="ja/" lang="ja" hreflang="ja" dir="ltr">日本語</a></li><li><a data-keep-campaign href="ko/" lang="ko" hreflang="ko" dir="ltr">한국어</a></li><li><a data-keep-campaign href="cs/" lang="cs" hreflang="cs" dir="ltr">Čeština</a></li><li><a data-keep-campaign href="sk/" lang="sk" hreflang="sk" dir="ltr">Slovenčina</a></li><li><a data-keep-campaign href="it/" lang="it" hreflang="it" dir="ltr">Italiano</a></li><li><a data-keep-campaign href="pt-br/" lang="pt-BR" hreflang="pt-BR" dir="ltr">Português (Brasil)</a></li><li><a data-keep-campaign href="pt-pt/" lang="pt-PT" hreflang="pt-PT" dir="ltr">Português (Portugal)</a></li><li><a data-keep-campaign href="nl/" lang="nl" hreflang="nl" dir="ltr">Nederlands</a></li><li><a data-keep-campaign href="sv/" lang="sv" hreflang="sv" dir="ltr">Svenska</a></li><li><a data-keep-campaign href="da/" lang="da" hreflang="da" dir="ltr">Dansk</a></li><li><a data-keep-campaign href="nb/" lang="nb" hreflang="nb" dir="ltr">Norsk bokmål</a></li><li><a data-keep-campaign href="fi/" lang="fi" hreflang="fi" dir="ltr">Suomi</a></li><li><a data-keep-campaign href="pl/" lang="pl" hreflang="pl" dir="ltr">Polski</a></li><li><a data-keep-campaign href="ro/" lang="ro" hreflang="ro" dir="ltr">Română</a></li><li><a data-keep-campaign href="hu/" lang="hu" hreflang="hu" dir="ltr">Magyar</a></li><li><a data-keep-campaign href="tr/" lang="tr" hreflang="tr" dir="ltr">Türkçe</a></li><li><a data-keep-campaign href="uk/" lang="uk" hreflang="uk" dir="ltr">Українська</a></li><li><a data-keep-campaign href="ar/" lang="ar" hreflang="ar" dir="rtl">العربية</a></li><li><a data-keep-campaign href="he/" lang="he" hreflang="he" dir="rtl">עברית</a></li><li><a data-keep-campaign href="hi/" lang="hi" hreflang="hi" dir="ltr">हिन्दी</a></li><li><a data-keep-campaign href="id/" lang="id" hreflang="id" dir="ltr">Bahasa Indonesia</a></li><li><a data-keep-campaign href="ms/" lang="ms" hreflang="ms" dir="ltr">Bahasa Melayu</a></li><li><a data-keep-campaign href="vi/" lang="vi" hreflang="vi" dir="ltr">Tiếng Việt</a></li><li><a data-keep-campaign href="th/" lang="th" hreflang="th" dir="ltr">ไทย</a></li><li><a data-keep-campaign href="ru/" lang="ru" hreflang="ru" dir="ltr">Русский</a></li></ul></details>
     </nav>
   </header>
   <main id="top">
-    <section class="wrap hero" aria-labelledby="headline">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="dot"></span> On-device photo cleanup</p>
-        <h1 id="headline">Tidy up.<br><span>Stay private.</span></h1>
-        <p class="lead">Review similar photos and find the videos taking up the most room. Your library stays on your iPhone.</p>
-        <div class="actions">
-          <a class="button primary" href="#overview">Watch the overview <span aria-hidden="true">▷</span></a>
-          <a class="button secondary" data-store-download href="https://apps.apple.com/app/apple-store/id6760967181?pt=127903384&amp;ct=web-home&amp;mt=8">Get Photowise <span aria-hidden="true">↗</span></a>
+    <section class="hero-shell" id="overview" aria-labelledby="headline">
+      <div class="hero wrap">
+        <div class="hero-copy" id="overview-title">
+          <p class="kicker">Photo cleaner for iPhone</p>
+          <h1 class="display" id="headline">Keep the good shots. <em>Clear the rest.</em></h1>
+          <p class="lead">Swipe through screenshots, notes and blurry shots. Compare similar photos and find the videos taking up the most space.</p>
+          <div class="hero-actions">
+            <a class="button" id="scan-prompt" data-store-download href="https://apps.apple.com/app/apple-store/id6760967181?pt=127903384&amp;ct=web-home&amp;mt=8">Download on the App Store <span aria-hidden="true">↗</span></a>
+            <a class="jump-link" href="#films">Explore features <span aria-hidden="true">↓</span></a>
+          </div>
+          <p class="small-note">Photo analysis happens on your iPhone.</p>
         </div>
-      </div>
-      <div class="gallery" aria-label="Photowise iPhone screens">
-        <div class="orbit orbit-outer"></div><div class="orbit orbit-inner"></div>
-        <div class="device device-back"><img src="media/similar.jpg" width="540" height="1174" alt="Photowise groups similar photos for review"></div>
-        <div class="device device-front"><img src="media/home.jpg" width="540" height="1174" alt="Photowise home shows cleanup categories and the Large Videos shortcut" fetchpriority="high"></div>
+        <figure class="swipe-stage" id="review-workflow" data-demo data-left-message="Demo photo moved to the Recycle Bin." data-right-message="Demo photo kept.">
+          <div class="swipe-visual" data-visual>
+            <div class="photo-print print-left" aria-hidden="true"></div>
+            <div class="photo-print print-right" aria-hidden="true"></div>
+            <div class="preview-phone" data-card>
+              <img src="media/move.webp" width="436" height="948" alt="PhotoWise moving a blurred photo of a red umbrella to the Recycle Bin." fetchpriority="high" draggable="false">
+              <img src="media/keep.webp" width="436" height="948" alt="PhotoWise keeping a sharper shot of the same red umbrella." draggable="false">
+            </div>
+          </div>
+          <figcaption class="swipe-caption" id="chapter-title">
+            <p data-status aria-live="polite">Preview the swipe with demo photos.</p>
+            <div class="swipe-controls" data-controls hidden>
+              <button type="button" data-choice="left" aria-label="Move to Recycle Bin. Swipe left to move to Recycle Bin"><span aria-hidden="true">←</span> Move to Recycle Bin</button>
+              <button type="button" data-choice="right" aria-label="Keep photo. Swipe right to keep">Keep photo <span aria-hidden="true">→</span></button>
+            </div>
+            <noscript>Swipe left to move a photo to the Recycle Bin, or right to keep it.</noscript>
+          </figcaption>
+        </figure>
       </div>
     </section>
-    <section id="films" class="wrap films" aria-labelledby="film-title">
-      <div class="section-heading">
-        <div><p class="eyebrow">Product demos</p><h2 id="film-title">See it in action.</h2></div>
+    <section class="section feature-section wrap" id="films" aria-labelledby="features-title">
+      <div class="feature-heading" id="film-title">
+        <h2 id="features-title">Find what’s worth clearing</h2>
+        <p>Start with whatever is taking up space in your library.</p>
       </div>
-      <div class="film-grid film-grid--portrait">
-        <article class="film" id="overview">
-          <video controls playsinline preload="none" poster="media/midnight-funk/kinetic-stack.jpg?v=hd-1" aria-labelledby="overview-title">
-            <source src="media/midnight-funk/kinetic-stack.mp4" type="video/mp4">
-            <a href="media/midnight-funk/kinetic-stack.mp4">Watch “Tidy up. Stay private”</a>
-          </video>
-          <div class="film-info"><div><h3 id="overview-title">Tidy up. Stay private.</h3><p>Compare similar shots, preview big videos, and review items before deleting.</p></div><span class="duration">0:39</span></div>
-        </article>
-        <article class="film" id="large-videos">
-          <video controls playsinline preload="none" poster="media/midnight-funk/night-spotlight.jpg?v=hd-1" aria-labelledby="largest-title">
-            <source src="media/midnight-funk/night-spotlight.mp4" type="video/mp4">
-            <a href="media/midnight-funk/night-spotlight.mp4">Watch “Start with the biggest videos”</a>
-          </video>
-          <div class="film-info"><div><h3 id="largest-title">Start with the biggest videos.</h3><p>Find videos by original file size and play one before deciding.</p></div><span class="duration">0:39</span></div>
-        </article>
-        <article class="film" id="similar-photos">
-          <video controls playsinline preload="none" poster="media/midnight-funk/clean-cards.jpg?v=hd-1" aria-labelledby="split-title">
-            <source src="media/midnight-funk/clean-cards.mp4" type="video/mp4">
-            <a href="media/midnight-funk/clean-cards.mp4">Watch “Keep your favorite shot”</a>
-          </video>
-          <div class="film-info"><div><h3 id="split-title">Keep your favorite shot.</h3><p>Compare shots from the same group before choosing what to keep.</p></div><span class="duration">0:39</span></div>
-        </article>
-        <article class="film" id="cleanup-categories">
-          <video controls playsinline preload="none" poster="media/midnight-funk/bold-type.jpg?v=hd-1" aria-labelledby="scan-title">
-            <source src="media/midnight-funk/bold-type.mp4" type="video/mp4">
-            <a href="media/midnight-funk/bold-type.mp4">Watch “Find what to review”</a>
-          </video>
-          <div class="film-info"><div><h3 id="scan-title">Find what to review.</h3><p>Jump from your library into similar shots, large videos, or screenshot cleanup.</p></div><span class="duration">0:39</span></div>
-        </article>
-        <article class="film" id="library-tour">
-          <video controls playsinline preload="none" poster="media/midnight-funk/contact-sheet.jpg?v=hd-1" aria-labelledby="spotlight-title">
-            <source src="media/midnight-funk/contact-sheet.mp4" type="video/mp4">
-            <a href="media/midnight-funk/contact-sheet.mp4">Watch “A closer look at your library”</a>
-          </video>
-          <div class="film-info"><div><h3 id="spotlight-title">A closer look at your library.</h3><p>Open a group and compare its photos before clearing clutter.</p></div><span class="duration">0:39</span></div>
-        </article>
-        <article class="film" id="review-workflow">
-          <video controls playsinline preload="none" poster="media/midnight-funk/split-review.jpg?v=hd-1" aria-labelledby="chapter-title">
-            <source src="media/midnight-funk/split-review.mp4" type="video/mp4">
-            <a href="media/midnight-funk/split-review.mp4">Watch “Review before deleting”</a>
-          </video>
-          <div class="film-info"><div><h3 id="chapter-title">Review before deleting.</h3><p>Swipe up to move a screenshot to the Recycle Bin, then review what you moved.</p></div><span class="duration">0:39</span></div>
-        </article>
+      <fieldset class="feature-explorer" id="cleanup-categories">
+        <legend class="sr-only">Features</legend>
+        <input class="feature-input" type="radio" name="feature" id="feature-similar" checked>
+        <input class="feature-input" type="radio" name="feature" id="feature-videos">
+        <input class="feature-input" type="radio" name="feature" id="feature-clutter">
+        <div class="feature-choices" id="scan-title">
+          <label for="feature-similar"><strong>Similar photos</strong><span>Keep your favorite shot from a group.</span></label>
+          <label for="feature-videos"><strong>Large videos</strong><span>See original sizes and preview before you decide.</span></label>
+          <label for="feature-clutter"><strong>Screenshots, notes and blur</strong><span>Review the shots that accumulate between the ones you love.</span></label>
+        </div>
+        <div class="feature-display">
+          <figure id="similar-photos">
+            <img src="media/similar.webp" width="436" height="948" loading="lazy" decoding="async" alt="PhotoWise comparing three photos of a dog, one marked Best Photo.">
+            <figcaption id="split-title">Compare similar photos and choose which ones to keep.</figcaption>
+          </figure>
+          <figure id="large-videos">
+            <img src="media/videos.webp" width="436" height="948" loading="lazy" decoding="async" alt="PhotoWise listing videos of 27.7, 10.2, and 4.4 MB, largest first.">
+            <figcaption id="largest-title">Start with the biggest videos</figcaption>
+          </figure>
+          <figure id="clutter">
+            <img src="media/home.webp" width="436" height="948" loading="lazy" decoding="async" alt="The PhotoWise home screen shows Screenshots and Notes as separate categories.">
+            <figcaption>Start with a category and decide one photo at a time.</figcaption>
+          </figure>
+        </div>
+      </fieldset>
+    </section>
+    <section class="section privacy" id="library-tour" aria-labelledby="privacy-title">
+      <div class="wrap" id="spotlight-title">
+        <h2 id="privacy-title">Review first. Delete when you’re sure.</h2>
+        <p>PhotoWise analyzes your photos on your iPhone. You can restore items from the in-app Recycle Bin before you confirm their deletion from Photos.</p>
       </div>
     </section>
-    <section class="wrap privacy" aria-labelledby="privacy-title">
-      <div><p class="eyebrow">Privacy</p><h2 id="privacy-title">Your photos stay yours.</h2><p>Photo analysis runs on your iPhone. No account required.</p></div>
-      <div class="download">
-        <div class="download-copy">
-          <a class="button primary" data-store-download href="https://apps.apple.com/app/apple-store/id6760967181?pt=127903384&amp;ct=web-home&amp;mt=8">Get Photowise <span aria-hidden="true">↗</span></a>
-          <p id="scan-prompt">Or scan with your iPhone.</p>
-        </div>
-        <img class="store-qr" src="media/app-store-qr.png" width="120" height="120" alt="QR code for Photowise on the App Store" aria-describedby="scan-prompt" loading="lazy">
+    <section class="section wrap" id="guides" aria-labelledby="guides-title">
+      <h2 id="guides-title">iPhone cleanup guides</h2>
+      <div class="guides">
+        <a data-keep-campaign href="guides/swipe-to-delete-photos.html">How to swipe to delete photos on iPhone</a>
+        <a data-keep-campaign href="guides/find-large-videos.html">How to find large videos on iPhone</a>
       </div>
+    </section>
+    <section class="section wrap faq" id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Questions before you start</h2>
+      <details><summary>Does swiping left delete a photo immediately?</summary><p>A left swipe moves the photo to PhotoWise’s Recycle Bin. You can restore it there until you confirm deletion from Photos.</p></details>
+      <details><summary>How do I find my largest videos?</summary><p>Open Large Videos to see original file sizes, largest first. You can preview each video before moving it to the Recycle Bin.</p></details>
+      <details><summary>Where are my photos analyzed?</summary><p>PhotoWise performs photo analysis on your iPhone. <a href="privacy-policy-en.html">Privacy</a></p></details>
     </section>
   </main>
-  <footer class="wrap foot"><span>Photowise</span><span>For iPhone</span></footer>
+  <footer class="wrap footer">
+    <a class="brand" href="./"><img src="media/icon.webp" width="32" height="32" alt="">PhotoWise</a>
+    <nav class="footer-links" aria-label="Support">
+      <a href="support.html">Support</a>
+      <a href="privacy-policy-en.html">Privacy</a>
+      <a href="terms-of-service-en.html">Terms</a>
+    </nav>
+  </footer>
 </body>
 </html>
