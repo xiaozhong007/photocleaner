@@ -1,0 +1,83 @@
+ar/index.html
+  s_14c46db65d96ab::t_c70764236243c8 86-87
+pt-br/index.html
+  s_14c46db65d96ab::t_c70764236243c8 86-87
+he/index.html
+  s_14c46db65d96ab::t_c70764236243c8 86-87
+nb/index.html
+  s_14c46db65d96ab::t_c70764236243c8 86-87
+guides/de/fotos-durch-wischen-loeschen.html
+  s_14c46db65d96ab::t_c70764236243c8 28
+nl/index.html
+  s_14c46db65d96ab::t_c70764236243c8 86-87
+es-es/index.html
+  s_14c46db65d96ab::t_c70764236243c8 86-87
+tr/index.html
+  s_14c46db65d96ab::t_c70764236243c8 86-87
+pt-pt/index.html
+  s_14c46db65d96ab::t_c70764236243c8 86-87
+zh-hant/index.html
+  s_14c46db65d96ab::t_c70764236243c8 86-87
+ru/index.html
+  s_14c46db65d96ab::t_c70764236243c8 86-87
+de/index.html
+  s_14c46db65d96ab::t_c70764236243c8 86-87
+vi/index.html
+  s_14c46db65d96ab::t_c70764236243c8 86-87
+cs/index.html
+  s_14c46db65d96ab::t_c70764236243c8 86-87
+ja/index.html
+  s_14c46db65d96ab::t_c70764236243c8 86-87
+es-mx/index.html
+  s_14c46db65d96ab::t_c70764236243c8 86-87
+pl/index.html
+  s_14c46db65d96ab::t_c70764236243c8 86-87
+ms/index.html
+  s_14c46db65d96ab::t_c70764236243c8 86-87
+uk/index.html
+  s_14c46db65d96ab::t_c70764236243c8 86-87
+th/index.html
+  s_14c46db65d96ab::t_c70764236243c8 86-87
+id/index.html
+  s_14c46db65d96ab::t_c70764236243c8 86-87
+zh-hans/index.html
+  s_14c46db65d96ab::t_c70764236243c8 86-87
+fr/index.html
+  s_14c46db65d96ab::t_c70764236243c8 86-87
+da/index.html
+  s_14c46db65d96ab::t_c70764236243c8 86-87
+hu/index.html
+  s_14c46db65d96ab::t_c70764236243c8 86-87
+sv/index.html
+  s_14c46db65d96ab::t_c70764236243c8 86-87
+sk/index.html
+  s_14c46db65d96ab::t_c70764236243c8 86-87
+fi/index.html
+  s_14c46db65d96ab::t_c70764236243c8 86-87
+ro/index.html
+  s_14c46db65d96ab::t_c70764236243c8 86-87
+ko/index.html
+  s_14c46db65d96ab::t_c70764236243c8 86-87
+hi/index.html
+  s_14c46db65d96ab::t_c70764236243c8 86-87
+guides/es/eliminar-fotos-deslizando.html
+  s_14c46db65d96ab::t_c70764236243c8 28
+it/index.html
+  s_14c46db65d96ab::t_c70764236243c8 86-87
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.56-trip",
+  "base_commit_sha": "3cd0ff1ad5c242a7a312fa0b0c07b3e171223a44",
+  "prompts": {},
+  "sessions": {
+    "s_14c46db65d96ab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24678-c190-7211-afad-d78a53660b3b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "zhougaolei <zhougaolei@trip.com>"
+    }
+  }
+}
