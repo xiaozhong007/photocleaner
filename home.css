@@ -87,6 +87,13 @@
   max-width: 10ch;
   color: var(--night-ink);
 }
+.duo-copy h2:not(:lang(en)) {
+  max-width: none;
+  text-wrap: balance;
+}
+.duo-copy:lang(ko) {
+  word-break: keep-all;
+}
 .duo-copy p:not(.kicker) {
   max-width: 43ch;
   color: var(--night-muted);
