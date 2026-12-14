@@ -1,0 +1,21 @@
+home.css
+  s_14c46db65d96ab::t_5e691c0c0ae1d1 69-124
+index.html
+  s_14c46db65d96ab::t_72458c7f7d1700 7,79,132-152,171
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.54-trip",
+  "base_commit_sha": "ac3a4a597f0a6c717558e37d82ee7a8c453bf17f",
+  "prompts": {},
+  "sessions": {
+    "s_14c46db65d96ab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24678-c190-7211-afad-d78a53660b3b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "zhougaolei <zhougaolei@trip.com>"
+    }
+  }
+}
