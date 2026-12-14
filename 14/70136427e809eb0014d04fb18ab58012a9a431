@@ -1,0 +1,79 @@
+ar/index.html
+  s_14c46db65d96ab::t_c1cc71da9e17fb 79,132-152,171
+cs/index.html
+  s_14c46db65d96ab::t_782acf8f08a664 79,132-152,171
+da/index.html
+  s_14c46db65d96ab::t_9b09e2e1f3075e 79,132-152,171
+de/index.html
+  s_14c46db65d96ab::t_fe20a308c03028 79,132-152,171
+es-es/index.html
+  s_14c46db65d96ab::t_db7e8792902626 79,132-152,171
+es-mx/index.html
+  s_14c46db65d96ab::t_a958ddb1550398 79,132-152,171
+fi/index.html
+  s_14c46db65d96ab::t_f5dc8ecd4425f2 79,132-152,171
+fr/index.html
+  s_14c46db65d96ab::t_88db2fffe7b5aa 79,132-152,171
+he/index.html
+  s_14c46db65d96ab::t_2eb3ed2237cd88 79,132-152,171
+hi/index.html
+  s_14c46db65d96ab::t_49000dd001fa25 79,132-152,171
+hu/index.html
+  s_14c46db65d96ab::t_75377d5e5df4ff 79,132-152,171
+id/index.html
+  s_14c46db65d96ab::t_75e614d38d7fc0 79,132-152,171
+it/index.html
+  s_14c46db65d96ab::t_b22e8afbad6b51 79,132-152,171
+ja/index.html
+  s_14c46db65d96ab::t_24381b254c41e2 79,132-152,171
+ko/index.html
+  s_14c46db65d96ab::t_e930bcf37181f4 79,132-152,171
+ms/index.html
+  s_14c46db65d96ab::t_b19b2926f5ca8b 79,132-152,171
+nb/index.html
+  s_14c46db65d96ab::t_bf398ed5871f10 79,132-152,171
+nl/index.html
+  s_14c46db65d96ab::t_f871cb1d68bfdd 79,132-152,171
+pl/index.html
+  s_14c46db65d96ab::t_e1487285724516 79,132-152,171
+pt-br/index.html
+  s_14c46db65d96ab::t_7f2a6e932e9a61 79,132-152,171
+pt-pt/index.html
+  s_14c46db65d96ab::t_a6105c8f7384a7 79,132-152,171
+ro/index.html
+  s_14c46db65d96ab::t_bd2ce7bb2972f6 79,132-152,171
+ru/index.html
+  s_14c46db65d96ab::t_d4d13de4eff788 79,132-152,171
+sk/index.html
+  s_14c46db65d96ab::t_f7a411f5e9b689 79,132-152,171
+sv/index.html
+  s_14c46db65d96ab::t_fdc3a7d7760b11 79,132-152,171
+th/index.html
+  s_14c46db65d96ab::t_19a691fc14efad 79,132-152,171
+tr/index.html
+  s_14c46db65d96ab::t_4caf95425a9ef7 79,132-152,171
+uk/index.html
+  s_14c46db65d96ab::t_e6d450649942c5 79,132-152,171
+vi/index.html
+  s_14c46db65d96ab::t_8c54f7c4e42a09 79,132-152,171
+zh-hans/index.html
+  s_14c46db65d96ab::t_ffbdf133deda21 79,132-152,171
+zh-hant/index.html
+  s_14c46db65d96ab::t_5ae29ae59dd92d 79,132-152,171
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.56-trip",
+  "base_commit_sha": "1470136427e809eb0014d04fb18ab58012a9a431",
+  "prompts": {},
+  "sessions": {
+    "s_14c46db65d96ab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24678-c190-7211-afad-d78a53660b3b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "zhougaolei <zhougaolei@trip.com>"
+    }
+  }
+}
