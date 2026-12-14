@@ -59,6 +59,39 @@
   color: #102b39;
   background: var(--cyan);
 }
+.desktop-download-qr {
+  display: none;
+}
+@media (min-width: 1024px) and (hover: hover) and (pointer: fine) {
+  .hero-actions {
+    display: grid;
+    grid-template-columns: minmax(0, max-content) max-content;
+    align-content: center;
+    align-items: end;
+    justify-items: start;
+    gap: 0 clamp(18px, 2.5vw, 36px);
+  }
+  .hero-actions .jump-link {
+    align-self: start;
+  }
+  .desktop-download-qr {
+    display: grid;
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    align-self: center;
+    gap: 6px;
+    inline-size: 147px;
+    margin: 0;
+    text-align: center;
+    font-size: .875rem;
+    color: var(--night-muted);
+  }
+  .desktop-download-code {
+    aspect-ratio: 1;
+    border-radius: 7px;
+    background: white url('media/app-store-qr.png') center / contain no-repeat;
+  }
+}
 .jump-link {
   display: inline-flex;
   align-items: center;
