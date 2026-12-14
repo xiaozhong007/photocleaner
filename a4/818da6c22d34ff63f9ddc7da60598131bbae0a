@@ -1,0 +1,81 @@
+ar/index.html
+  s_14c46db65d96ab::t_6ac9afe027a4ea 52
+cs/index.html
+  s_14c46db65d96ab::t_82fc5b0ad17fce 52
+da/index.html
+  s_14c46db65d96ab::t_229f1f2f455965 52
+de/index.html
+  s_14c46db65d96ab::t_407e4026518ee8 52
+es-es/index.html
+  s_14c46db65d96ab::t_35441d25a69c30 52
+es-mx/index.html
+  s_14c46db65d96ab::t_aaff00cfcfcabf 52
+fi/index.html
+  s_14c46db65d96ab::t_4ea2e5a9e1cbf6 52
+fr/index.html
+  s_14c46db65d96ab::t_71eac2e29f6cc3 52
+he/index.html
+  s_14c46db65d96ab::t_949705cc8df28e 52
+hi/index.html
+  s_14c46db65d96ab::t_946e9b9646ccb6 52
+hu/index.html
+  s_14c46db65d96ab::t_a76935ec77c903 52
+id/index.html
+  s_14c46db65d96ab::t_1f4165b5cc751c 52
+index.html
+  s_14c46db65d96ab::t_46d781b7f4052a 52
+it/index.html
+  s_14c46db65d96ab::t_e6ea519a99fa13 52
+ja/index.html
+  s_14c46db65d96ab::t_289cf39a1bdbcc 52
+ko/index.html
+  s_14c46db65d96ab::t_0d91b665394f4a 52
+ms/index.html
+  s_14c46db65d96ab::t_333dfff1caac65 52
+nb/index.html
+  s_14c46db65d96ab::t_71ec3c951e8777 52
+nl/index.html
+  s_14c46db65d96ab::t_9ce46b7e4e078a 52
+pl/index.html
+  s_14c46db65d96ab::t_f9a909580e94e9 52
+pt-br/index.html
+  s_14c46db65d96ab::t_c5ca2cd5edd86f 52
+pt-pt/index.html
+  s_14c46db65d96ab::t_0c434423ae2535 52
+ro/index.html
+  s_14c46db65d96ab::t_b008a5e2cb3233 52
+ru/index.html
+  s_14c46db65d96ab::t_3d541a5d6c4c65 52
+sk/index.html
+  s_14c46db65d96ab::t_c7c0dd92658a0a 52
+sv/index.html
+  s_14c46db65d96ab::t_804e48ce18518e 52
+th/index.html
+  s_14c46db65d96ab::t_9b330b2795c0a4 52
+tr/index.html
+  s_14c46db65d96ab::t_29cace93d52a0c 52
+uk/index.html
+  s_14c46db65d96ab::t_f3ab427b6f4184 52
+vi/index.html
+  s_14c46db65d96ab::t_df2f381bbfc40e 52
+zh-hans/index.html
+  s_14c46db65d96ab::t_8ddc6f08dd563c 52
+zh-hant/index.html
+  s_14c46db65d96ab::t_ec9bda8ae85ac9 52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.56-trip",
+  "base_commit_sha": "a4818da6c22d34ff63f9ddc7da60598131bbae0a",
+  "prompts": {},
+  "sessions": {
+    "s_14c46db65d96ab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24678-c190-7211-afad-d78a53660b3b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "zhougaolei <zhougaolei@trip.com>"
+    }
+  }
+}
