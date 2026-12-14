@@ -1,0 +1,83 @@
+es-mx/index.html
+  s_14c46db65d96ab::t_27098bec637fd4 76-79
+it/index.html
+  s_14c46db65d96ab::t_27098bec637fd4 76-79
+he/index.html
+  s_14c46db65d96ab::t_27098bec637fd4 76-79
+vi/index.html
+  s_14c46db65d96ab::t_27098bec637fd4 76-79
+fr/index.html
+  s_14c46db65d96ab::t_27098bec637fd4 76-79
+fi/index.html
+  s_14c46db65d96ab::t_27098bec637fd4 76-79
+zh-hant/index.html
+  s_14c46db65d96ab::t_27098bec637fd4 76-79
+id/index.html
+  s_14c46db65d96ab::t_27098bec637fd4 76-79
+sv/index.html
+  s_14c46db65d96ab::t_27098bec637fd4 76-79
+nb/index.html
+  s_14c46db65d96ab::t_27098bec637fd4 76-79
+pt-br/index.html
+  s_14c46db65d96ab::t_27098bec637fd4 76-79
+ro/index.html
+  s_14c46db65d96ab::t_27098bec637fd4 76-79
+index.html
+  s_14c46db65d96ab::t_27098bec637fd4 76-79
+ru/index.html
+  s_14c46db65d96ab::t_27098bec637fd4 76-79
+ar/index.html
+  s_14c46db65d96ab::t_27098bec637fd4 76-79
+tr/index.html
+  s_14c46db65d96ab::t_27098bec637fd4 76-79
+da/index.html
+  s_14c46db65d96ab::t_27098bec637fd4 76-79
+pt-pt/index.html
+  s_14c46db65d96ab::t_27098bec637fd4 76-79
+uk/index.html
+  s_14c46db65d96ab::t_27098bec637fd4 76-79
+nl/index.html
+  s_14c46db65d96ab::t_27098bec637fd4 76-79
+zh-hans/index.html
+  s_14c46db65d96ab::t_27098bec637fd4 76-79
+de/index.html
+  s_14c46db65d96ab::t_27098bec637fd4 76-79
+cs/index.html
+  s_14c46db65d96ab::t_27098bec637fd4 76-79
+sk/index.html
+  s_14c46db65d96ab::t_27098bec637fd4 76-79
+hi/index.html
+  s_14c46db65d96ab::t_27098bec637fd4 76-79
+ja/index.html
+  s_14c46db65d96ab::t_27098bec637fd4 76-79
+ko/index.html
+  s_14c46db65d96ab::t_27098bec637fd4 76-79
+es-es/index.html
+  s_14c46db65d96ab::t_27098bec637fd4 76-79
+hu/index.html
+  s_14c46db65d96ab::t_27098bec637fd4 76-79
+th/index.html
+  s_14c46db65d96ab::t_27098bec637fd4 76-79
+home.css
+  s_14c46db65d96ab::t_27098bec637fd4 62-94
+ms/index.html
+  s_14c46db65d96ab::t_27098bec637fd4 76-79
+pl/index.html
+  s_14c46db65d96ab::t_27098bec637fd4 76-79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.56-trip",
+  "base_commit_sha": "7aefc070631336fe97182a93d6d9e931ad9fb2d2",
+  "prompts": {},
+  "sessions": {
+    "s_14c46db65d96ab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24678-c190-7211-afad-d78a53660b3b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "zhougaolei <zhougaolei@trip.com>"
+    }
+  }
+}
