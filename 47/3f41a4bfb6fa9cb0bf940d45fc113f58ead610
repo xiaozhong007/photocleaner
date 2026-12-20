@@ -1,0 +1,21 @@
+index.html
+  s_14c46db65d96ab::t_7caae7538e6dbc 136,149
+zh-hans/index.html
+  s_14c46db65d96ab::t_68766842803a00 14,122,126,130,136,149
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.56-trip",
+  "base_commit_sha": "473f41a4bfb6fa9cb0bf940d45fc113f58ead610",
+  "prompts": {},
+  "sessions": {
+    "s_14c46db65d96ab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24678-c190-7211-afad-d78a53660b3b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "zhougaolei <zhougaolei@trip.com>"
+    }
+  }
+}
