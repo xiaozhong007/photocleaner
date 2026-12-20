@@ -1,0 +1,52 @@
+.guide-answer {
+  margin-block: 24px 40px;
+  padding: 18px 22px;
+  border-inline-start: 3px solid #648270;
+  border-radius: 0 12px 12px 0;
+  background: #e9eee5;
+}
+.guide-answer p {
+  margin: 0;
+}
+.guide-frames {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(12px, 3vw, 22px);
+  margin-block: 24px 40px;
+}
+.article .guide-frames figure {
+  min-width: 0;
+  margin: 0;
+  padding: clamp(10px, 2vw, 18px);
+  border: 1px solid #d7ded3;
+  border-radius: 16px;
+  background: #eef1ea;
+}
+.article .guide-frames img {
+  display: block;
+  width: min(100%, 264px);
+  height: auto;
+  max-width: none;
+  margin-inline: auto;
+  border: 1px solid #35483e;
+  border-radius: 12px;
+}
+.article .guide-frames img.guide-frame-light {
+  border-color: #c3ccc2;
+}
+.article .guide-frames figcaption {
+  margin: 12px auto 0;
+  max-width: 30ch;
+  font-size: .94rem;
+  line-height: 1.45;
+}
+.guide-frames figcaption strong {
+  display: block;
+  margin-block-end: 3px;
+  color: var(--ink);
+}
+@media (max-width: 440px) {
+  .guide-frames {
+    grid-template-columns: 1fr;
+  }
+}
