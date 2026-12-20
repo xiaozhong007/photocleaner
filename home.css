@@ -491,6 +491,10 @@ html[dir="rtl"] .home .swipe-controls button {
 }
 .locale-picker bdi {
   min-inline-size: 0;
+  text-align: left;
+}
+.locale-picker:dir(rtl) bdi {
+  text-align: right;
 }
 .locale-picker a[aria-current="page"] {
   background: #344762;
