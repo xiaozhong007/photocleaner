@@ -1,0 +1,23 @@
+guides/find-large-videos.html
+  s_14c46db65d96ab::t_72dc6d55a9a9f0 15,26-28,30-32,34-48,50
+guides/guide-photos.css
+  s_14c46db65d96ab::t_5d55ffa703f3fc 1-52
+guides/swipe-to-delete-photos.html
+  s_14c46db65d96ab::t_ed4cf00a832f11 15,26-28,30-32,34-59,61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.56-trip",
+  "base_commit_sha": "b5303017fc365fefdf4fe1af88dd5ea6e95e82ed",
+  "prompts": {},
+  "sessions": {
+    "s_14c46db65d96ab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24678-c190-7211-afad-d78a53660b3b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "zhougaolei <zhougaolei@trip.com>"
+    }
+  }
+}
