@@ -49,11 +49,11 @@
   <link rel="sitemap" href="https://xiaozhong007.github.io/photocleaner/sitemap.xml">
   <link rel="icon" type="image/webp" href="../media/icon.webp">
   <link rel="stylesheet" href="../site.css">
-  <link rel="stylesheet" href="../home.css?v=ec3ea2bf8f1baed217103d2bc1caf711afe34e15e65a8f7fa8b1826b4fcb1609">
+  <link rel="stylesheet" href="../home.css?v=ebc7c709c5ded428536817631cea34551d8149c54a4c1619ee8ef4f5e471e233">
   <script src="../download-links.js" defer></script>
-  <script src="../swipe-demo.js" defer></script>
+  <script src="../swipe-demo.js?v=a9a8bd4a2a1124854491c652b368ed9ca7bb786da649fba42e073fd95bb833ec" defer></script>
 </head>
-<body class="home">
+<body class="home home-compact">
   <a class="skip" href="#top">Siirry sisältöön</a>
   <header class="header wrap">
     <a class="brand" href="../"><img src="../media/icon.webp" width="32" height="32" alt="">PhotoWise</a>
@@ -80,7 +80,7 @@
             <a class="jump-link" href="#films">Ominaisuudet <span aria-hidden="true">↓</span></a>
           </div>
           <p class="small-note">Kuvien analysointi tapahtuu iPhonessasi.</p>
-          <a class="jump-link" href="#iphone-duo">iPhone Duo -tuki <span aria-hidden="true">↓</span></a>
+
         </div>
         <figure class="swipe-stage" id="review-workflow" data-demo data-left-message="Esimerkkikuva siirrettiin roskakoriin." data-right-message="Esimerkkikuva säilytettiin.">
           <div class="swipe-visual" data-visual>
@@ -97,6 +97,7 @@
               <button type="button" data-choice="left" aria-label="Siirrä roskakoriin. Siirrä roskakoriin pyyhkäisemällä vasemmalle"><span aria-hidden="true">←</span> Siirrä roskakoriin</button>
               <button type="button" data-choice="right" aria-label="Säilytä kuva. Säilytä pyyhkäisemällä oikealle">Säilytä kuva <span aria-hidden="true">→</span></button>
             </div>
+            <p class="swipe-reassurance">Voit palauttaa kuvia roskakorista.</p>
             <noscript>Siirrä roskakoriin pyyhkäisemällä vasemmalle · Säilytä pyyhkäisemällä oikealle</noscript>
           </figcaption>
         </figure>
@@ -133,6 +134,15 @@
         </div>
       </fieldset>
     </section>
+    <section class="section wrap restore-summary" id="library-tour" aria-labelledby="restore-title">
+  <div class="restore-layout">
+    <div class="restore-copy" id="spotlight-title">
+      <h2 id="restore-title">Muutitko mielesi? Palauta kuva.</h2>
+      <p>Voit palauttaa kuvan sovelluksen roskakorista ennen kuin vahvistat poiston Kuvat-apissa.</p>
+    </div>
+
+  </div>
+</section>
     <section class="section duo-section" id="iphone-duo" aria-labelledby="duo-title">
   <div class="duo-layout wrap">
     <div class="duo-copy">
@@ -154,12 +164,6 @@
     </div>
   </div>
 </section>
-    <section class="section privacy" id="library-tour" aria-labelledby="privacy-title">
-      <div class="wrap" id="spotlight-title">
-        <h2 id="privacy-title">Kuvien analysointi tapahtuu iPhonessasi.</h2>
-        <p>Voit palauttaa kuvan sovelluksen roskakorista ennen kuin vahvistat poiston Kuvat-apissa.</p>
-      </div>
-    </section>
     <section class="section wrap" id="guides" aria-labelledby="guides-title">
       <h2 id="guides-title">Oppaat</h2>
       <div class="guides guide-links">
@@ -174,6 +178,9 @@
       <details><summary>Missä kuvani analysoidaan?</summary><p>Kuvien analysointi tapahtuu iPhonessasi. <a href="../privacy-policy-en.html">Tietosuoja <span class="link-language" lang="en">(EN)</span></a></p></details>
       <details><summary>Tukeeko PhotoWise iPhone Duoa?</summary><p>Kyllä. PhotoWise 4.2.8 mukautuu molempiin näyttöihin. Näyttöä vaihtaessa kuvan suurennus säilyy ja videon toisto jatkuu samasta kohdasta.</p></details>
     </section>
+    <div class="wrap closing-download">
+      <a class="button" data-store-download href="https://apps.apple.com/app/apple-store/id6760967181?pt=127903384&amp;ct=web-home-fi&amp;mt=8">Lataa App Storesta <span aria-hidden="true">↗</span></a>
+    </div>
   </main>
   <footer class="wrap footer">
     <a class="brand" href="../"><img src="../media/icon.webp" width="32" height="32" alt="">PhotoWise</a>

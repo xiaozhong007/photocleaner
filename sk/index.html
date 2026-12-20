@@ -49,11 +49,11 @@
   <link rel="sitemap" href="https://xiaozhong007.github.io/photocleaner/sitemap.xml">
   <link rel="icon" type="image/webp" href="../media/icon.webp">
   <link rel="stylesheet" href="../site.css">
-  <link rel="stylesheet" href="../home.css?v=ec3ea2bf8f1baed217103d2bc1caf711afe34e15e65a8f7fa8b1826b4fcb1609">
+  <link rel="stylesheet" href="../home.css?v=ebc7c709c5ded428536817631cea34551d8149c54a4c1619ee8ef4f5e471e233">
   <script src="../download-links.js" defer></script>
-  <script src="../swipe-demo.js" defer></script>
+  <script src="../swipe-demo.js?v=a9a8bd4a2a1124854491c652b368ed9ca7bb786da649fba42e073fd95bb833ec" defer></script>
 </head>
-<body class="home">
+<body class="home home-compact">
   <a class="skip" href="#top">Preskočiť na obsah</a>
   <header class="header wrap">
     <a class="brand" href="../"><img src="../media/icon.webp" width="32" height="32" alt="">PhotoWise</a>
@@ -80,7 +80,7 @@
             <a class="jump-link" href="#films">Funkcie <span aria-hidden="true">↓</span></a>
           </div>
           <p class="small-note">Analýza fotiek prebieha vo vašom iPhone.</p>
-          <a class="jump-link" href="#iphone-duo">Podpora iPhonu Duo <span aria-hidden="true">↓</span></a>
+
         </div>
         <figure class="swipe-stage" id="review-workflow" data-demo data-left-message="Ukážková fotka je v koši." data-right-message="Ukážková fotka zostala.">
           <div class="swipe-visual" data-visual>
@@ -97,6 +97,7 @@
               <button type="button" data-choice="left" aria-label="Presunúť do koša. Potiahnutím doľava presuniete fotku do koša"><span aria-hidden="true">←</span> Presunúť do koša</button>
               <button type="button" data-choice="right" aria-label="Nechať si fotku. Potiahnutím doprava si fotku necháte">Nechať si fotku <span aria-hidden="true">→</span></button>
             </div>
+            <p class="swipe-reassurance">Fotky môžete obnoviť z koša.</p>
             <noscript>Potiahnutím doľava presuniete fotku do koša · Potiahnutím doprava si fotku necháte</noscript>
           </figcaption>
         </figure>
@@ -133,6 +134,15 @@
         </div>
       </fieldset>
     </section>
+    <section class="section wrap restore-summary" id="library-tour" aria-labelledby="restore-title">
+  <div class="restore-layout">
+    <div class="restore-copy" id="spotlight-title">
+      <h2 id="restore-title">Zmenili ste názor? Obnovte fotku.</h2>
+      <p>Fotku môžete obnoviť z koša aplikácie, kým nepotvrdíte jej vymazanie vo Fotkách.</p>
+    </div>
+
+  </div>
+</section>
     <section class="section duo-section" id="iphone-duo" aria-labelledby="duo-title">
   <div class="duo-layout wrap">
     <div class="duo-copy">
@@ -154,12 +164,6 @@
     </div>
   </div>
 </section>
-    <section class="section privacy" id="library-tour" aria-labelledby="privacy-title">
-      <div class="wrap" id="spotlight-title">
-        <h2 id="privacy-title">Analýza fotiek prebieha vo vašom iPhone.</h2>
-        <p>Fotku môžete obnoviť z koša aplikácie, kým nepotvrdíte jej vymazanie vo Fotkách.</p>
-      </div>
-    </section>
     <section class="section wrap" id="guides" aria-labelledby="guides-title">
       <h2 id="guides-title">Návody</h2>
       <div class="guides guide-links">
@@ -174,6 +178,9 @@
       <details><summary>Kde prebieha analýza fotiek?</summary><p>Analýza fotiek prebieha vo vašom iPhone. <a href="../privacy-policy-en.html">Súkromie <span class="link-language" lang="en">(EN)</span></a></p></details>
       <details><summary>Podporuje PhotoWise iPhone Duo?</summary><p>Áno. PhotoWise 4.2.8 sa prispôsobí obom displejom. Pri prepnutí zostane zachované priblíženie fotky aj pozícia prehrávania videa.</p></details>
     </section>
+    <div class="wrap closing-download">
+      <a class="button" data-store-download href="https://apps.apple.com/app/apple-store/id6760967181?pt=127903384&amp;ct=web-home-sk&amp;mt=8">Stiahnuť z App Storu <span aria-hidden="true">↗</span></a>
+    </div>
   </main>
   <footer class="wrap footer">
     <a class="brand" href="../"><img src="../media/icon.webp" width="32" height="32" alt="">PhotoWise</a>
