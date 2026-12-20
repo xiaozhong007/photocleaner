@@ -1,0 +1,35 @@
+de/index.html
+  s_14c46db65d96ab::t_0a4c83eddc54f3 85-103,160-163
+es-es/index.html
+  s_14c46db65d96ab::t_e5ea3198e765de 85-103,160-163
+es-mx/index.html
+  s_14c46db65d96ab::t_b7973fbf03b54f 85-103,160-163
+fr/index.html
+  s_14c46db65d96ab::t_e9ffc4250c956b 85-103,160-163
+hi/index.html
+  s_14c46db65d96ab::t_e5909db8670753 90-91
+index.html
+  s_14c46db65d96ab::t_7ae6aa1589048f 90-91,162
+ja/index.html
+  s_14c46db65d96ab::t_a2cb1a0f2d8922 85-103,160-163
+ko/index.html
+  s_14c46db65d96ab::t_cc065a0c15f406 85-103,160-163
+zh-hans/index.html
+  s_14c46db65d96ab::t_7bdb7b9452db01 85-103,160-163
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.56-trip",
+  "base_commit_sha": "a80011cb7c604e33354c3afff354ff4b90c4ebd8",
+  "prompts": {},
+  "sessions": {
+    "s_14c46db65d96ab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24678-c190-7211-afad-d78a53660b3b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "zhougaolei <zhougaolei@trip.com>"
+    }
+  }
+}
