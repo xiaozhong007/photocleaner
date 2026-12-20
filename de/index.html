@@ -82,7 +82,25 @@
           <p class="small-note">Die Fotoanalyse läuft auf deinem iPhone.</p>
 
         </div>
-<figure class="swipe-stage" id="review-workflow"><div class="swipe-visual"><div class="preview-phone"><img src="../media/de/review-guide.jpg" width="436" height="948" alt="Nach links in den Papierkorb wischen · Nach rechts wischen zum Behalten" fetchpriority="high"></div></div><figcaption class="swipe-caption" id="chapter-title"><p>Nach links in den Papierkorb wischen · Nach rechts wischen zum Behalten</p><p class="swipe-reassurance">Du kannst Fotos aus dem Papierkorb wiederherstellen.</p></figcaption></figure>
+        <figure class="swipe-stage" id="review-workflow" data-demo data-left-message="Das Beispielfoto liegt jetzt im Papierkorb." data-right-message="Das Beispielfoto bleibt erhalten.">
+          <div class="swipe-visual" data-visual>
+            <div class="photo-print print-left" aria-hidden="true"></div>
+            <div class="photo-print print-right" aria-hidden="true"></div>
+            <div class="preview-phone" data-card>
+              <img src="../media/de/move-trash.webp" width="436" height="948" alt="Nach links in den Papierkorb wischen" fetchpriority="high" draggable="false">
+              <img src="../media/de/keep-trash.webp" width="436" height="948" alt="Nach rechts wischen zum Behalten" draggable="false">
+            </div>
+          </div>
+          <figcaption class="swipe-caption" id="chapter-title">
+            <p data-status aria-live="polite">Probiere die Wischgeste mit Beispielfotos aus.</p>
+            <div class="swipe-controls" data-controls hidden>
+              <button type="button" data-choice="left" aria-label="In den Papierkorb. Nach links in den Papierkorb wischen"><span aria-hidden="true">←</span> In den Papierkorb</button>
+              <button type="button" data-choice="right" aria-label="Foto behalten. Nach rechts wischen zum Behalten">Foto behalten <span aria-hidden="true">→</span></button>
+            </div>
+            <p class="swipe-reassurance">Du kannst Fotos aus dem Papierkorb wiederherstellen.</p>
+            <noscript>Nach links in den Papierkorb wischen · Nach rechts wischen zum Behalten</noscript>
+          </figcaption>
+        </figure>
       </div>
     </section>
     <section class="section feature-section wrap" id="films" aria-labelledby="features-title">
@@ -138,6 +156,10 @@
       <figure class="duo-display duo-outer">
         <figcaption>Außendisplay</figcaption>
         <img src="../media/de/duo-outer.jpg" width="519" height="754" loading="lazy" decoding="async" alt="PhotoWise zeigt ähnliche Fotos und große Videos auf dem Außendisplay des iPhone Duo.">
+      </figure>
+      <figure class="duo-display">
+        <figcaption>Innendisplay</figcaption>
+        <img src="../media/de/duo-inner.jpg" width="519" height="754" loading="lazy" decoding="async" alt="Dieselbe Mediathek auf dem Innendisplay mit größeren Vorschauen und mehr sichtbaren Kategorien.">
       </figure>
     </div>
   </div>

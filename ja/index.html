@@ -82,7 +82,25 @@
           <p class="small-note">写真の分析はiPhone内で行います。</p>
 
         </div>
-<figure class="swipe-stage" id="review-workflow"><div class="swipe-visual"><div class="preview-phone"><img src="../media/ja/review-guide.jpg" width="436" height="948" alt="左スワイプでゴミ箱へ · 右スワイプで残す" fetchpriority="high"></div></div><figcaption class="swipe-caption" id="chapter-title"><p>左スワイプでゴミ箱へ · 右スワイプで残す</p><p class="swipe-reassurance">写真はゴミ箱から復元できます。</p></figcaption></figure>
+        <figure class="swipe-stage" id="review-workflow" data-demo data-left-message="サンプル写真をゴミ箱に移しました。" data-right-message="サンプル写真を残しました。">
+          <div class="swipe-visual" data-visual>
+            <div class="photo-print print-left" aria-hidden="true"></div>
+            <div class="photo-print print-right" aria-hidden="true"></div>
+            <div class="preview-phone" data-card>
+              <img src="../media/ja/move-trash.webp" width="436" height="948" alt="左スワイプでゴミ箱へ" fetchpriority="high" draggable="false">
+              <img src="../media/ja/keep-trash.webp" width="436" height="948" alt="右スワイプで残す" draggable="false">
+            </div>
+          </div>
+          <figcaption class="swipe-caption" id="chapter-title">
+            <p data-status aria-live="polite">サンプル写真でスワイプを試せます。</p>
+            <div class="swipe-controls" data-controls hidden>
+              <button type="button" data-choice="left" aria-label="ゴミ箱に移す. 左スワイプでゴミ箱へ"><span aria-hidden="true">←</span> ゴミ箱に移す</button>
+              <button type="button" data-choice="right" aria-label="写真を残す. 右スワイプで残す">写真を残す <span aria-hidden="true">→</span></button>
+            </div>
+            <p class="swipe-reassurance">写真はゴミ箱から復元できます。</p>
+            <noscript>左スワイプでゴミ箱へ · 右スワイプで残す</noscript>
+          </figcaption>
+        </figure>
       </div>
     </section>
     <section class="section feature-section wrap" id="films" aria-labelledby="features-title">
@@ -138,6 +156,10 @@
       <figure class="duo-display duo-outer">
         <figcaption>外側のディスプレイ</figcaption>
         <img src="../media/ja/duo-outer.jpg" width="519" height="754" loading="lazy" decoding="async" alt="iPhone Duoの外側のディスプレイに表示された、類似写真とサイズの大きい動画のカテゴリ。">
+      </figure>
+      <figure class="duo-display">
+        <figcaption>内側のディスプレイ</figcaption>
+        <img src="../media/ja/duo-inner.jpg" width="519" height="754" loading="lazy" decoding="async" alt="同じライブラリを内側のディスプレイに表示。プレビューが大きくなり、より多くのカテゴリが見えます。">
       </figure>
     </div>
   </div>
