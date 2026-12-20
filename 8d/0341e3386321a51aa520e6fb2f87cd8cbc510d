@@ -1,0 +1,81 @@
+ar/index.html
+  s_14c46db65d96ab::t_1fb621a56b4a6d 52,54,56,83,100,137-145,181-183
+cs/index.html
+  s_14c46db65d96ab::t_ddbcf25639fe94 52,54,56,83,100,137-145,181-183
+da/index.html
+  s_14c46db65d96ab::t_832569af54f93d 52,54,56,83,100,137-145,181-183
+de/index.html
+  s_14c46db65d96ab::t_011ae742bd97fb 52,54,56,83,85,119-127,159-161
+es-es/index.html
+  s_14c46db65d96ab::t_ddb23075c90b9a 52,54,56,83,85,119-127,159-161
+es-mx/index.html
+  s_14c46db65d96ab::t_a64983c541129d 52,54,56,83,85,119-127,159-161
+fi/index.html
+  s_14c46db65d96ab::t_d9410721af0631 52,54,56,83,100,137-145,181-183
+fr/index.html
+  s_14c46db65d96ab::t_9c91f908c95c54 52,54,56,83,85,119-127,159-161
+he/index.html
+  s_14c46db65d96ab::t_dcfeae9283de0a 52,54,56,83,100,137-145,181-183
+hi/index.html
+  s_14c46db65d96ab::t_d0119813dfe27d 52,54,56,83,100,137-145,181-183
+home.css
+  s_14c46db65d96ab::t_989790e6849e02 524-613
+hu/index.html
+  s_14c46db65d96ab::t_d7956cb2c0470a 52,54,56,83,100,137-145,181-183
+id/index.html
+  s_14c46db65d96ab::t_6f25e4ce1532ce 52,54,56,83,100,137-145,181-183
+index.html
+  s_14c46db65d96ab::t_934ff5b17a8504 52,54,56,83,100,137-145,181-183
+it/index.html
+  s_14c46db65d96ab::t_ae2377808308de 52,54,56,83,100,137-145,181-183
+ja/index.html
+  s_14c46db65d96ab::t_f4e290f55dfa2c 52,54,56,83,85,119-127,159-161
+ko/index.html
+  s_14c46db65d96ab::t_e36bbbd112083b 52,54,56,83,85,119-127,159-161
+ms/index.html
+  s_14c46db65d96ab::t_d106e99afd33c0 52,54,56,83,100,137-145,181-183
+nb/index.html
+  s_14c46db65d96ab::t_019cf0d708c62f 52,54,56,83,100,137-145,181-183
+nl/index.html
+  s_14c46db65d96ab::t_2e170a14297d5f 52,54,56,83,100,137-145,181-183
+pl/index.html
+  s_14c46db65d96ab::t_388d5bf12efc60 52,54,56,83,100,137-145,181-183
+pt-br/index.html
+  s_14c46db65d96ab::t_d31a0e983e522f 52,54,56,83,100,137-145,181-183
+pt-pt/index.html
+  s_14c46db65d96ab::t_cd7320ff46016b 52,54,56,83,100,137-145,181-183
+ro/index.html
+  s_14c46db65d96ab::t_4c0393c34d3420 52,54,56,83,100,137-145,181-183
+ru/index.html
+  s_14c46db65d96ab::t_db6892996ddbb0 52,54,56,83,100,137-145,181-183
+sk/index.html
+  s_14c46db65d96ab::t_e9cfc63fdd7818 52,54,56,83,100,137-145,181-183
+sv/index.html
+  s_14c46db65d96ab::t_dcee4f92402965 52,54,56,83,100,137-145,181-183
+swipe-demo.js
+  s_14c46db65d96ab::t_a55b60ac0fef40 5-10,12-15,17-21,23-28,30-36,38-46,48-51
+th/index.html
+  s_14c46db65d96ab::t_371c89bcba5f6c 52,54,56,83,100,137-145,181-183
+tr/index.html
+  s_14c46db65d96ab::t_14434b0c6e541f 52,54,56,83,100,137-145,181-183
+uk/index.html
+  s_14c46db65d96ab::t_c88ce7cfb28464 52,54,56,83,100,137-145,181-183
+vi/index.html
+  s_14c46db65d96ab::t_ad2077ae74bf16 52,54,56,83,100,137-145,181-183
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.56-trip",
+  "base_commit_sha": "8d0341e3386321a51aa520e6fb2f87cd8cbc510d",
+  "prompts": {},
+  "sessions": {
+    "s_14c46db65d96ab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24678-c190-7211-afad-d78a53660b3b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "zhougaolei <zhougaolei@trip.com>"
+    }
+  }
+}
