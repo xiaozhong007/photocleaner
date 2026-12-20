@@ -454,28 +454,33 @@ html[dir="rtl"] .home .swipe-controls button {
 .locale-picker summary:hover {
   text-decoration: underline;
 }
-.locale-picker ul {
+.locale-picker .locale-menu {
   position: absolute;
   inset-inline-end: 0;
-  inset-block-start: 100%;
+  inset-block-start: calc(100% + 8px);
   z-index: 2;
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 2px 9px;
-  width: min(520px, 100%);
-  max-height: min(62vh, 458px);
-  margin: 0;
-  padding: 12px;
-  overflow: auto;
-  overscroll-behavior: contain;
+  inline-size: min(520px, 100%);
+  padding: 8px;
   border: 1px solid #71819b;
   border-radius: 13px;
   background: #1c2a41;
   color: #f5f3ed;
   box-shadow: 0 13px 22px #0b152a70;
+}
+.locale-picker ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2px 9px;
+  max-block-size: min(62vh, 440px);
+  margin: 0;
+  padding: 4px;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scroll-padding-block: 12px;
+  mask-image: linear-gradient(to bottom, transparent, #000 12px, #000 calc(100% - 12px), transparent);
   list-style: none;
 }
-.locale-picker:not([open]) ul {
+.locale-picker:not([open]) .locale-menu {
   display: none;
 }
 .locale-picker a {
@@ -483,6 +488,9 @@ html[dir="rtl"] .home .swipe-controls button {
   font-size: .9rem;
   border-radius: 7px;
   overflow-wrap: anywhere;
+}
+.locale-picker bdi {
+  min-inline-size: 0;
 }
 .locale-picker a[aria-current="page"] {
   background: #344762;
