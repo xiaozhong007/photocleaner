@@ -1,0 +1,23 @@
+it/index.html
+  s_14c46db65d96ab::t_f9db84cab0b85b 14,89-90,122,126,130,142,157,161
+pt-br/index.html
+  s_14c46db65d96ab::t_4aec162b5a73ac 14,89-90,122,126,130,142,157,161
+zh-hant/index.html
+  s_14c46db65d96ab::t_bc96f1e44a0a15 14,89-90,122,126,130,142,157,161
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.56-trip",
+  "base_commit_sha": "812371cc2d3930d27b878ae64912b4d0184e3248",
+  "prompts": {},
+  "sessions": {
+    "s_14c46db65d96ab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24678-c190-7211-afad-d78a53660b3b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "zhougaolei <zhougaolei@trip.com>"
+    }
+  }
+}
