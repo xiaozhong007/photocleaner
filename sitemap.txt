@@ -30,6 +30,9 @@ https://xiaozhong007.github.io/photocleaner/ms/
 https://xiaozhong007.github.io/photocleaner/vi/
 https://xiaozhong007.github.io/photocleaner/th/
 https://xiaozhong007.github.io/photocleaner/ru/
+https://xiaozhong007.github.io/photocleaner/fr-ca/
+https://xiaozhong007.github.io/photocleaner/en-gb/
+https://xiaozhong007.github.io/photocleaner/en-ca/
 https://xiaozhong007.github.io/photocleaner/guides/swipe-to-delete-photos.html
 https://xiaozhong007.github.io/photocleaner/guides/es/eliminar-fotos-deslizando.html
 https://xiaozhong007.github.io/photocleaner/guides/de/fotos-durch-wischen-loeschen.html
