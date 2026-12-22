@@ -1,0 +1,19 @@
+guides/iphone-storage-full-what-to-delete-first.html
+  s_14c46db65d96ab::t_2841d7301f4f37 1-50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.56-trip",
+  "base_commit_sha": "e90219c4ada840bb47cccefa3f82bc533ce2d522",
+  "prompts": {},
+  "sessions": {
+    "s_14c46db65d96ab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24678-c190-7211-afad-d78a53660b3b",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "zhougaolei <zhougaolei@trip.com>"
+    }
+  }
+}
