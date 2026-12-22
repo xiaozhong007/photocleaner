@@ -1,0 +1,31 @@
+guides/de/fotos-durch-wischen-loeschen.html
+  s_14c46db65d96ab::t_e5ce86ff88e6b7 7,15,26-34
+guides/de/grosse-videos-finden.html
+  s_14c46db65d96ab::t_69b26fc7464c4d 7,15,26-32
+guides/es/eliminar-fotos-deslizando.html
+  s_14c46db65d96ab::t_dfd2aa7f7e070c 6-7,15,25-33,36
+guides/es/encontrar-videos-grandes.html
+  s_14c46db65d96ab::t_0475247a13c3bc 6-7,15,25-32,35
+guides/find-large-videos.html
+  s_14c46db65d96ab::t_3fa2c5fc29c0b8 28
+guides/swipe-to-delete-photos.html
+  s_14c46db65d96ab::t_73792f5868f213 45
+index.html
+  s_14c46db65d96ab::t_c100996d37a114 7,130,143
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.56-trip",
+  "base_commit_sha": "694eeaaa67ac505369866e4183472074dc660d47",
+  "prompts": {},
+  "sessions": {
+    "s_14c46db65d96ab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24678-c190-7211-afad-d78a53660b3b",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "zhougaolei <zhougaolei@trip.com>"
+    }
+  }
+}
