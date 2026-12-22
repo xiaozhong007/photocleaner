@@ -39,4 +39,5 @@ https://xiaozhong007.github.io/photocleaner/guides/de/fotos-durch-wischen-loesch
 https://xiaozhong007.github.io/photocleaner/guides/find-large-videos.html
 https://xiaozhong007.github.io/photocleaner/guides/es/encontrar-videos-grandes.html
 https://xiaozhong007.github.io/photocleaner/guides/de/grosse-videos-finden.html
+https://xiaozhong007.github.io/photocleaner/guides/iphone-storage-full-what-to-delete-first.html
 https://xiaozhong007.github.io/photocleaner/support.html
