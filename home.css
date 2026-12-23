@@ -517,7 +517,16 @@ html[dir="rtl"] .home .swipe-controls button {
   font-weight: 600;
 }
 @media (max-width: 520px) {
+  .locale-picker .locale-menu {
+    max-block-size: min(62vh, 440px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    box-shadow: none;
+  }
   .locale-picker ul {
+    max-block-size: none;
+    overflow: visible;
+    mask-image: none;
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .home .header .nav a[href$="support.html"] {
